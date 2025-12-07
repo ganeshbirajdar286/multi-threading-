@@ -1,0 +1,16 @@
+{
+  "name": "multi-threading",
+  "version": "1.0.0",
+  "description": "",
+  "main": "normal.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jimp": "^1.6.0"
+  }
+}
